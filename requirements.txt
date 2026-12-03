@@ -1,0 +1,7 @@
+# Disarankan Python 3.10-3.12; Python 3.14 didukung dengan wheel biner modern.
+# Untuk Python 3.9-3.11, Anda bisa menurunkan pin ke opencv-contrib-python 4.8.x + numpy<2.0.
+opencv-contrib-python>=4.10.0.84,<5.0
+numpy>=2.0,<3.0
+pandas>=2.2,<3.0
+matplotlib>=3.8,<4.0
+scikit-learn>=1.5,<2.0

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime artifacts (keep structure via .gitkeep)
+dataset/train/*
+!dataset/train/.gitkeep
+dataset/test/*
+!dataset/test/.gitkeep
+dataset/impostor/*
+!dataset/impostor/.gitkeep
+models/*
+!models/.gitkeep
+logs/*
+!logs/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Local Haar xml if downloaded manually
+haarcascade_frontalface_default.xml
